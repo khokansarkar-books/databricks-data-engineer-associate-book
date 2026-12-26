@@ -1,0 +1,20 @@
+# Chapter 14: Git Folders and Bundle Configuration
+# Section: Declarative Automation Bundles > Resources
+
+resources:
+  jobs:
+    retail_daily:
+      name: retail_daily
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+      tasks:
+        - task_key: ingest_orders
+          notebook_task:
+            notebook_path: ../retail_jobs/ingest_orders.py
+          max_retries: 2
+        - task_key: build_silver
+          depends_on:
+            - task_key: ingest_orders
+          notebook_task:
+            notebook_path: ../retail_jobs/build_silver.py

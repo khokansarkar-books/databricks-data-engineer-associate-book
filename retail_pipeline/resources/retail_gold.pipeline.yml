@@ -1,0 +1,14 @@
+# The gold pipeline from Lab 10, Step 5, owned by the bundle (Lab 15, Step 4).
+resources:
+  pipelines:
+    retail_gold:
+      name: retail_gold
+      catalog: ${var.catalog}
+      schema: gold
+      serverless: true
+      configuration:
+        # Lets gold.sql read the right catalog in dev and prod
+        source_catalog: ${var.catalog}
+      libraries:
+        - file:
+            path: ../retail_pipelines/gold.sql

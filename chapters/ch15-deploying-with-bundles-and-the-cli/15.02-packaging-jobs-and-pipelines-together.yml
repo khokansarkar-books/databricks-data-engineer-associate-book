@@ -1,0 +1,25 @@
+# Chapter 15: Deploying with Bundles and the CLI
+# Section: Packaging jobs and pipelines together
+# Fragment: replace the <placeholders> or ... before running.
+
+resources:
+  pipelines:
+    retail_gold:
+      name: retail_gold
+      catalog: ${var.catalog}
+      schema: gold
+      serverless: true
+      libraries:
+        - file:
+            path: ../retail_pipelines/gold.sql
+
+  jobs:
+    retail_daily:
+      name: retail_daily
+      tasks:
+        # ... ingestion, silver and validation tasks from Chapter 14 ...
+        - task_key: refresh_gold
+          depends_on:
+            - task_key: validate
+          pipeline_task:
+            pipeline_id: ${resources.pipelines.retail_gold.id}

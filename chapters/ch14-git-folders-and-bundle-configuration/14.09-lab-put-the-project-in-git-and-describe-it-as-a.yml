@@ -1,0 +1,25 @@
+# Chapter 14: Git Folders and Bundle Configuration
+# Section: Lab 14: Put the project in Git and describe it as a bundle > Part B: Describe the job as a bundle
+
+resources:
+  jobs:
+    retail_daily:
+      name: retail_daily
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+      tasks:
+        - task_key: ingest_orders
+          notebook_task:
+            notebook_path: ../retail_jobs/ingest_orders.py
+          max_retries: 2
+        - task_key: build_silver
+          depends_on:
+            - task_key: ingest_orders
+          notebook_task:
+            notebook_path: ../retail_jobs/build_silver.py
+        - task_key: validate
+          depends_on:
+            - task_key: build_silver
+          notebook_task:
+            notebook_path: ../retail_jobs/validate.py

@@ -1,0 +1,28 @@
+# The daily job as it stands at the end of Lab 15: ingest, silver, validate, then the gold pipeline.
+resources:
+  jobs:
+    retail_daily:
+      name: retail_daily
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+      tasks:
+        - task_key: ingest_orders
+          notebook_task:
+            notebook_path: ../retail_jobs/ingest_orders.py
+          max_retries: 2
+        - task_key: build_silver
+          depends_on:
+            - task_key: ingest_orders
+          notebook_task:
+            notebook_path: ../retail_jobs/build_silver.py
+        - task_key: validate
+          depends_on:
+            - task_key: build_silver
+          notebook_task:
+            notebook_path: ../retail_jobs/validate.py
+        - task_key: refresh_gold
+          depends_on:
+            - task_key: validate
+          pipeline_task:
+            pipeline_id: ${resources.pipelines.retail_gold.id}

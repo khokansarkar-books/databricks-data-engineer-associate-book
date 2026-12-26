@@ -1,0 +1,8 @@
+retail_pipeline/
+├── databricks.yml
+├── resources/
+│   └── retail_daily.job.yml
+└── retail_jobs/
+    ├── ingest_orders.py
+    ├── build_silver.py
+    └── validate.py

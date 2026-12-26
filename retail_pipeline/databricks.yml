@@ -1,0 +1,33 @@
+# The retail pipeline bundle built in Chapters 12 to 15.
+# Deploy:  databricks bundle deploy -t dev
+# Run:     databricks bundle run -t dev retail_daily
+
+bundle:
+  name: retail_pipeline
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: Catalog that holds the project tables
+    default: retail
+
+targets:
+  dev:
+    mode: development
+    default: true
+    # The workspace comes from your CLI profile (databricks auth login).
+    # To pin it, uncomment and fill in:
+    # workspace:
+    #   host: https://<your-workspace-url>
+
+  prod:
+    mode: production
+    workspace:
+      root_path: /Workspace/Shared/.bundle/${bundle.name}/${bundle.target}
+    variables:
+      catalog: retail_prod
+    # In a real deployment, run production as a service principal:
+    # run_as:
+    #   service_principal_name: <application-id>

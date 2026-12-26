@@ -1,0 +1,7 @@
+# Chapter 14: Git Folders and Bundle Configuration
+# Section: Variables and overrides > Lookup variables
+
+variables:
+  warehouse_id:
+    lookup:
+      warehouse: "Shared SQL Warehouse"

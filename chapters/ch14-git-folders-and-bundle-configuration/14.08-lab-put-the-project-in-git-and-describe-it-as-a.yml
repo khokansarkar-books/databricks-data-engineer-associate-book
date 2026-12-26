@@ -1,0 +1,29 @@
+# Chapter 14: Git Folders and Bundle Configuration
+# Section: Lab 14: Put the project in Git and describe it as a bundle > Part B: Describe the job as a bundle
+# Fragment: replace the <placeholders> or ... before running.
+
+bundle:
+  name: retail_pipeline
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: Catalog that holds the project tables
+    default: retail
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://<your-workspace-url>
+
+  prod:
+    mode: production
+    workspace:
+      host: https://<your-workspace-url>
+      root_path: /Workspace/Shared/.bundle/${bundle.name}/${bundle.target}
+    variables:
+      catalog: retail_prod

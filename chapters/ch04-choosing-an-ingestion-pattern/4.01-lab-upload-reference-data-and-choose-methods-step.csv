@@ -1,0 +1,9 @@
+store_id,store_name,region,opened
+S01,Downtown,North,2019-03-01
+S02,Riverside,North,2020-06-15
+S03,Harbor,South,2018-11-20
+S04,Old Town,South,2021-02-10
+S05,Airport,East,2022-08-05
+S06,University,East,2017-09-01
+S07,Hillside,West,2020-01-25
+S08,Lakeside,West,2023-04-12

@@ -1,0 +1,9 @@
+# Chapter 14: Git Folders and Bundle Configuration
+# Section: Declarative Automation Bundles > The structure of a bundle
+
+bundle:
+  name: retail_pipeline
+
+targets:
+  dev:
+    default: true

@@ -1,0 +1,7 @@
+# Chapter 14: Git Folders and Bundle Configuration
+# Section: Variables and overrides > Declaring and using variables
+
+variables:
+  catalog:
+    description: Catalog that holds the project tables
+    default: retail
