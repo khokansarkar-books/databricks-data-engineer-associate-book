@@ -7,7 +7,8 @@
 <p align="center">
   <b>Hands-on labs, exam traps and two full practice exams</b><br>
   Companion code for the book by Khokan Sarkar<br>
-  January 2027 edition · The Databricks Certification Series
+  January 2027 edition · The Databricks Certification Series<br>
+  Get the book on Amazon: <a href="https://www.amazon.com/dp/B0HXZYB9PG">Kindle</a> · <a href="https://www.amazon.com/dp/B0HXZSMWW3">Paperback</a> · <a href="https://www.amazon.com/dp/B0HXZHKGJ9">Hardcover</a>
 </p>
 
 ## About the book
