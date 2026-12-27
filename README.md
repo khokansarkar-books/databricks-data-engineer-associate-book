@@ -109,6 +109,8 @@ The tests generate the dataset, run the `build_silver` and `validate` notebooks 
 
 ## Also in The Databricks Certification Series
 
+- **Databricks Certified Data Engineer Professional Study Guide** (book 2): [Kindle](https://www.amazon.com/dp/B0HW61BS88) · [Paperback](https://www.amazon.com/dp/B0HXZ54TZB) · [Hardcover](https://www.amazon.com/dp/B0HXZBK617) · [companion code](https://github.com/khokansarkar-books/databricks-data-engineer-professional-book)
+
 Find the series on Amazon: [Khokan Sarkar, Databricks](https://www.amazon.com/s?k=Khokan+Sarkar+Databricks)
 
 ## Licence
