@@ -108,6 +108,11 @@ The tests generate the dataset, run the `build_silver` and `validate` notebooks 
   <i>Chapter 12: the retail job ingests in parallel, validates, then branches.</i>
 </p>
 
+## On the website
+
+- [Posts from this book](https://khokansarkar-books.github.io/books/databricks-data-engineer-associate/#posts): short, practical fixes for real problems
+- [Free practice exam](https://khokansarkar-books.github.io/practice/databricks-data-engineer-associate/): 150 original questions, timed or by section
+
 ## Also in The Databricks Certification Series
 
 - **Databricks Certified Data Engineer Professional Study Guide** (book 2): [Kindle](https://www.amazon.com/dp/B0HW61BS88) · [Paperback](https://www.amazon.com/dp/B0HXZ54TZB) · [Hardcover](https://www.amazon.com/dp/B0HXZBK617) · [companion code](https://github.com/khokansarkar-books/databricks-data-engineer-professional-book)
